@@ -32,7 +32,7 @@
 
 ## Run it
 
-Open `index.html` in your browser. No installation needed.
+[**Try it live →**](https://koushiki1122.github.io/stem-cell-colony-simulator/)
 
 ## Roadmap
 
